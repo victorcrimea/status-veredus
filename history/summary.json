@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.27%",
-    "time": 1330,
-    "timeDay": 813,
-    "timeWeek": 1122,
-    "timeMonth": 1048,
-    "timeYear": 1330,
+    "time": 1331,
+    "timeDay": 1407,
+    "timeWeek": 1163,
+    "timeMonth": 1060,
+    "timeYear": 1331,
     "dailyMinutesDown": {
       "2026-10-02": 395,
       "2026-11-08": 403
@@ -25,17 +25,19 @@
     "url": "https://demo.veredus.io",
     "icon": "https://icons.duckduckgo.com/ip3/demo.veredus.io.ico",
     "slug": "veredus-io-demo",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 812,
-    "timeDay": 2044,
-    "timeWeek": 1084,
-    "timeMonth": 812,
-    "timeYear": 812,
-    "dailyMinutesDown": {}
+    "status": "up",
+    "uptime": "98.67%",
+    "uptimeDay": "76.40%",
+    "uptimeWeek": "96.63%",
+    "uptimeMonth": "98.67%",
+    "uptimeYear": "98.67%",
+    "time": 873,
+    "timeDay": 2763,
+    "timeWeek": 1203,
+    "timeMonth": 873,
+    "timeYear": 873,
+    "dailyMinutesDown": {
+      "2026-12-14": 340
+    }
   }
 ]
