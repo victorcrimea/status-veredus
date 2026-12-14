@@ -1,7 +1,7 @@
 url: https://demo.veredus.io
-status: up
-code: 200
-responseTime: 597
-lastUpdated: 2026-12-13T09:52:42.286Z
+status: down
+code: 502
+responseTime: 3490
+lastUpdated: 2026-12-14T04:44:30.338Z
 startTime: 2026-11-26T18:03:53.665Z
 generator: Upptime <https://github.com/upptime/upptime>
